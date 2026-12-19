@@ -1,0 +1,5 @@
+mobilidade
+*.exe
+*.o
+.vscode/
+__pycache__/
